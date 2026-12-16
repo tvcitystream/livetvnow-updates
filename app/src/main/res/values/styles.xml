@@ -1,0 +1,20 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">#FF0B1730</item>
+        <item name="android:navigationBarColor">#FF0B1730</item>
+        <item name="colorAccent">#FF22E36B</item>
+        <item name="alertDialogTheme">@style/LtnDialog</item>
+    </style>
+
+    <!-- All popups (settings, catch-up lists, reminders...) in the app's navy theme. -->
+    <style name="LtnDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/ltn_dialog_bg</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="colorAccent">#FF22E36B</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:textColorSecondary">#FFB8C9E6</item>
+        <item name="android:textColorAlertDialogListItem">#FFFFFFFF</item>
+        <item name="colorControlHighlight">#771E88FF</item>
+    </style>
+</resources>
